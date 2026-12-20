@@ -319,6 +319,31 @@
   }
   footer a { color: var(--accent); text-decoration: none; }
 
+  /* LOGO STRIP */
+  #affiliations { padding: 3rem 0; border-bottom: none; }
+  .logo-strip {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 1.5rem;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 2rem 0;
+  }
+  .logo-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    gap: 0.9rem;
+  }
+  .logo-box { height: 70px; display: flex; align-items: center; justify-content: center; }
+  .logo-box img { max-height: 70px; max-width: 150px; width: auto; object-fit: contain; transition: transform 0.2s; }
+  .logo-item:hover .logo-box img { transform: translateY(-2px); }
+  .logo-caption { font-size: 0.85rem; font-weight: 500; color: var(--ink-faint); }
+
   /* ANIMATIONS */
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(14px); }
@@ -341,6 +366,7 @@
     .about-grid { grid-template-columns: 1fr; }
     .contact-grid { grid-template-columns: 1fr; }
     .projects-grid { grid-template-columns: 1fr; }
+    .logo-strip { flex-direction: column; align-items: center; }
   }
 </style>
 </head>
@@ -388,6 +414,24 @@
         alt="Sawon Mitra"
         onerror="this.style.display='none';"
       />
+    </div>
+  </section>
+
+  <!-- AFFILIATIONS (newest on the left) -->
+  <section id="affiliations">
+    <div class="logo-strip reveal">
+      <a class="logo-item" href="https://umanitoba.ca" target="_blank">
+        <div class="logo-box"><img src="logos/Screenshot 2026-12-21 004850.png" alt="University of Manitoba"/></div>
+        <p class="logo-caption">Summer'26</p>
+      </a>
+      <a class="logo-item" href="https://www.iitp.ac.in" target="_blank">
+        <div class="logo-box"><img src="logos/iit-patna.png" alt="IIT Patna"/></div>
+        <p class="logo-caption">2025</p>
+      </a>
+      <a class="logo-item" href="https://www.bitmesra.ac.in" target="_blank">
+        <div class="logo-box"><img src="logos/bit-mesra.png" alt="BIT Mesra"/></div>
+        <p class="logo-caption">'23 - Present</p>
+      </a>
     </div>
   </section>
 
